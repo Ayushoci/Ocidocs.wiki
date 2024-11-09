@@ -9,4 +9,7 @@
   
 ![image](https://github.com/user-attachments/assets/757ca2fb-ed52-4fb9-98b0-9766667dc491)
 
+```
+#systemctl status ssh
+```
 
