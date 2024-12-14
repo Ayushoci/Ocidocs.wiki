@@ -1,4 +1,4 @@
-## CREATE COMPUTE INSTANCE
+## 1 CREATE COMPUTE INSTANCE
 
 Go to the hamburger option , select compute --> Instances --> create instance.
 
@@ -18,7 +18,7 @@ Click on edit and fill all the details
 
 ![image](https://github.com/user-attachments/assets/eb0f27fb-34f8-45e6-adac-cec1ebcb8795)
 
-## Generating and using SSH Keys
+## 2 Generating and using SSH Keys
 
 
 ![image](https://github.com/user-attachments/assets/105c65ac-b700-4a13-a01f-521c2d3fbbf0)
