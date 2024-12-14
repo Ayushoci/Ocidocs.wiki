@@ -1,10 +1,10 @@
-## At OCI Console , increase the block volume size 
+## 6.1. At OCI Console , increase the block volume size 
 
-## Verify in Server before increasing the volume
+## 6.2. Verify in Server before increasing the volume
 
 ![image](https://github.com/user-attachments/assets/ed5f2f04-b307-4732-883c-14579e427718)
 
-## At Server level:-
+## 6.3. At Server level:-
 
 ## Update the volume in  server
 ```
