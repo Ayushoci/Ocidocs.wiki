@@ -6,7 +6,7 @@
 
 ## 6.3. At Server level:-
 
-## Update the volume in  server
+## 6.3.1. Update the volume in  server
 ```
 oci bv volume update  --volume-id ocid1.volume.oc1.iad.abuwcljtamge5vgjl2clwaftugtldnsfgohessclzrpilo47p5y5j7zbtyvq --size-in-gbs 100
 ```
