@@ -2,10 +2,9 @@
 
 We have two ways to solve this issue:
 
-1st way --> If our main server is also connected with any other server with the same VCN and both servers are reachable to each other.
-2nd way --> If our main server is not connected to any other server.
+# 1st way --> If our main server is also connected with any other server with the same VCN and both servers are reachable to each other.
 
-# 2nd Way
+# 2nd Way --> If our main server is not connected to any other server.
 
 Use ssh-keygen command to create a set of temporary public and private key.
 
