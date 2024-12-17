@@ -2,7 +2,7 @@
 
 Here we will work on to create a network between OCI using Fast Connect service and Azure using Express Route.
 
-## Create a compartment
+## 10.1 Create a compartment
 
 ### In OCI
 
@@ -16,7 +16,7 @@ In azure we call it as ‘Resource Group’, Click on create and enter resource 
 
 Click on Review and Create and it will be created.
 
-## Create a Virtual Network
+## 10.2 Create a Virtual Network
 
 ### In OCI
 
@@ -42,13 +42,13 @@ Now we can see both subnets are added, click on review and create.
 
 ![image](https://github.com/user-attachments/assets/2527aefa-7cab-4889-acdb-6e7f253abbc6)
 
-## Create a Instance
+## 10.3 Create a Instance
 
 ### In OCI
 
 ![image](https://github.com/user-attachments/assets/2335bb9c-1dfc-451a-9990-4d01ca22eca7)
 
-## In Azure
+### In Azure
 
 In Azure we call it as Virtual Machine, click on create
 
@@ -70,7 +70,7 @@ In the ingress rule, we have to add type as 8 , change the IP Protocol to ICMP a
 
 ![image](https://github.com/user-attachments/assets/5f9303ba-2d47-4612-92d7-409fb1824af2)
 
-## Creating Dynamic Routing Gateway(DRG)
+## 10.4 Creating Dynamic Routing Gateway(DRG)
 
 ### In OCI
 
@@ -88,7 +88,7 @@ Inside DRG  VCN Attachment  Create Virtual Cloud Network Attachment
 ![image](https://github.com/user-attachments/assets/f7cb0ed4-9be4-40e1-aeda-46850cb47e36)
 
 
-## Virtual Network Gateway
+## 10.5 Virtual Network Gateway
 
 ### In Azure
 
@@ -107,7 +107,7 @@ Here we have to add DRG in the route rules.
 
 ![image](https://github.com/user-attachments/assets/567c5dc5-0e78-42d0-87cf-f6c169e5c8ae)
 
-## Creating ExpressRoute
+## 10.6 Creating ExpressRoute
 
 ### In Azure
 
@@ -125,7 +125,7 @@ After the ExpressRoute is created, we have to go inside and there we will get a 
 
 ![image](https://github.com/user-attachments/assets/3026736b-8b91-44ca-a441-8eac91fc14cf)
 
-## Creating FastConnect
+## 10.7 Creating FastConnect
 
 ### In OCI
 
@@ -163,7 +163,7 @@ Now we will check in Azure ExpressRoute Details , we can see the primary and sec
 
 ![image](https://github.com/user-attachments/assets/ae8984cb-53d9-4736-ad54-3589297eb75e)
 
-## Verifying the Connection
+## 10.8 Verifying the Connection
 
 Now the configuration is completed, we have to verify the connection between both the servers(OCI and Azure) by pinging them, 
 
@@ -171,13 +171,13 @@ Go to Compute  Instance  Copy the public IP and login into the server
 
 Also for Azure(ToOCIVM)   Copy the public IP and login into the server
 
-## In OCI
+### In OCI
 
 We have to ping the private IP of the Azure VM, here we can 
 
 ![image](https://github.com/user-attachments/assets/90816fca-c9a6-4525-9ee3-033021486e60)
 
-## In Azure
+### In Azure
 
 We have to ping the private IP of the OCI Compute, here we can see it’s not pinging.
 
