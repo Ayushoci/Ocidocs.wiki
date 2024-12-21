@@ -6,6 +6,8 @@ We have two ways to solve this issue:
 
 # 2nd Way --> If our main server is not connected to any other server.
 
+Connect to Cloud Shell
+ 
 Use ssh-keygen command to create a set of temporary public and private key.
 
 ![image](https://github.com/user-attachments/assets/2e252ac0-69fe-402b-ad88-a2c23f6d5704)
