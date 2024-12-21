@@ -1,4 +1,4 @@
-# Creating a Topic
+# 11.1 Creating a Topic
 
 Go to Notification option on OCI, create topic.
 
@@ -12,7 +12,7 @@ Topic Created
 
 Now go inside the topic created.
 
-# Create Subscription
+# 11.2 Create Subscription
 
 ![image](https://github.com/user-attachments/assets/a61f6210-4076-4916-bf25-4060738cfe44)
 
@@ -28,7 +28,7 @@ After confirming, we will see the state as active.
 
 After this , we have to create the announcements.
 
-# Create Announcement
+# 11.3 Create Announcement
 
 We have to go to that bell icon  Create an announcement subscription.
 
@@ -42,7 +42,7 @@ Announcement created.
 
 ![image](https://github.com/user-attachments/assets/78688ca4-103d-4cae-a81d-1b7cadbc9c59)
 
-# Create Rule
+# 11.4 Create Rule
 
 Go to Observability & Management  Inside events service, select rules and create rule.
 
@@ -56,7 +56,7 @@ Rule created
 
 ![image](https://github.com/user-attachments/assets/4c9d41e9-452d-40c8-93b3-42218a04c145)
 
-# Alert Validation
+# 11.5 Alert Validation
 
 Now the notification service is created, we have to validate that it is working fine or not.
 
