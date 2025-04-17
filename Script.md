@@ -10,7 +10,6 @@ resource "oci_core_vcn" "vcn1" {
 
 # Creating 1st Subnet
 resource "oci_core_subnet" "example_subnet1" {
-#  availability_domain = data.oci_identity_availability_domain.ad1.name
   cidr_block = "10.3.20.0/24"
   display_name = "Subnet1"
   dns_label = "tfsubnet1"
@@ -21,7 +20,6 @@ resource "oci_core_subnet" "example_subnet1" {
 
 # Creating 2nd Subnet
 resource "oci_core_subnet" "example_subnet2" {
-#  availability_domain = data.oci_identity_availability_domain.ad1.name
   cidr_block = "10.3.21.0/24"
   display_name = "Subnet2"
   dns_label = "tfsubnet2"
